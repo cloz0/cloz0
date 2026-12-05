@@ -5,13 +5,13 @@
 
 # Berkan Baran
 
-**Software Developer · Embedded Systems · Aviation**
+**Computer Engineering Student · Software Development · Embedded Systems · Aviation**
 
 <a href="https://github.com/cloz0">
-  <img src="https://img.shields.io/badge/GitHub-cloz0-181717?style=flat-square&logo=github" />
+  <img src="https://img.shields.io/badge/GitHub-cloz0-181717?style=flat-square&logo=github" alt="GitHub"/>
 </a>
 <a href="https://www.linkedin.com/in/berkan-baran-788500301/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" />
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn"/>
 </a>
 
 </div>
@@ -20,15 +20,16 @@
 
 ## 👨‍💻 About Me
 
-I'm a university student at **Karamanoğlu Mehmetbey University**, interested in software development, embedded systems, electronics, and aviation.
+I'm a **Computer Engineering student at Karamanoğlu Mehmetbey University**, interested in software development, embedded systems, electronics, and aviation.
 
-I enjoy combining software and hardware to build practical projects and explore new technologies.
+I enjoy combining software and hardware to build practical projects, experiment with new technologies, and turn ideas into working solutions.
 
-- 💻 Developing applications and experimenting with different programming languages.
-- ⚡ Working with ESP32 and embedded systems.
-- ✈️ Developing model aircraft and flight control projects.
-- 📡 Exploring telemetry and wireless communication systems.
-- 🐧 Using Linux as my primary development environment.
+- 🎓 Computer Engineering student at Karamanoğlu Mehmetbey University
+- 💻 Interested in software development and application design
+- ⚡ Exploring embedded systems and microcontrollers
+- ✈️ Working on model aircraft and flight control projects
+- 📡 Interested in telemetry and wireless communication systems
+- 🐧 Using Linux as my primary development environment
 
 ---
 
@@ -91,13 +92,13 @@ I enjoy combining software and hardware to build practical projects and explore 
 <div align="center">
 
 <a href="https://github.com/cloz0">
-  <img src="https://img.shields.io/github/followers/cloz0?style=for-the-badge&logo=github&label=FOLLOWERS&color=238636" />
+  <img src="https://img.shields.io/github/followers/cloz0?style=for-the-badge&logo=github&label=FOLLOWERS&color=238636" alt="GitHub Followers"/>
 </a>
 <a href="https://github.com/cloz0?tab=repositories">
-  <img src="https://img.shields.io/github/stars/cloz0?style=for-the-badge&logo=github&label=STARS&color=8957e5" />
+  <img src="https://img.shields.io/github/stars/cloz0?style=for-the-badge&logo=github&label=STARS&color=8957e5" alt="GitHub Stars"/>
 </a>
 <a href="https://github.com/cloz0?tab=repositories">
-  <img src="https://img.shields.io/badge/Public%20Repositories-Explore-1f6feb?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/badge/Public%20Repositories-Explore-1f6feb?style=for-the-badge&logo=github" alt="Repositories"/>
 </a>
 
 </div>
@@ -111,7 +112,7 @@ I enjoy combining software and hardware to build practical projects and explore 
 My GitHub contribution calendar is displayed directly on my GitHub profile.
 
 <a href="https://github.com/cloz0">
-  <img src="https://img.shields.io/badge/View%20GitHub%20Contribution%20Calendar-58A6FF?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/View%20Contribution%20Calendar-58A6FF?style=for-the-badge&logo=github&logoColor=white" alt="Contribution Calendar"/>
 </a>
 
 </div>
