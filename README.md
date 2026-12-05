@@ -96,13 +96,16 @@ I enjoy combining software and hardware to build practical projects and explore 
 
 </div>
 
+
 ---
 
 ## 📈 Contribution Activity
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=cloz0&bg_color=0d1117&color=58a6ff&line=8957e5&point=ffffff&area=true&hide_border=true" alt="Contribution Graph" />
+<img src="https://ghchart.rshah.org/58A6FF/cloz0" alt="Berkan's GitHub Contribution Graph" width="95%"/>
+
+</div>
 
 </div>
 
@@ -113,24 +116,25 @@ I enjoy combining software and hardware to build practical projects and explore 
 <div align="center">
 
 <a href="https://github.com/cloz0">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 <a href="https://www.linkedin.com/in/berkan-baran-788500301/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="https://www.instagram.com/berkanbrn0/">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
 </a>
 <a href="mailto:berkanbaran0742@outlook.com">
-<img src="https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email"/>
+<img src="https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" />
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=cloz0&style=flat-square&color=58A6FF&label=PROFILE+VIEWS" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=cloz0&style=flat-square&color=58A6FF&label=PROFILE+VIEWS" />
 
 <br/><br/>
 
 <sub>Building · Learning · Exploring</sub>
 
 </div>
+
