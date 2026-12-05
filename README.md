@@ -87,33 +87,17 @@ I enjoy combining software and hardware to build practical projects, experiment 
 
 ---
 
-## 📊 GitHub Statistics
+## 🌐 Explore My GitHub
 
 <div align="center">
 
-<a href="https://github.com/cloz0">
-  <img src="https://img.shields.io/github/followers/cloz0?style=for-the-badge&logo=github&label=FOLLOWERS&color=238636" alt="GitHub Followers"/>
-</a>
 <a href="https://github.com/cloz0?tab=repositories">
-  <img src="https://img.shields.io/github/stars/cloz0?style=for-the-badge&logo=github&label=STARS&color=8957e5" alt="GitHub Stars"/>
-</a>
-<a href="https://github.com/cloz0?tab=repositories">
-  <img src="https://img.shields.io/badge/Public%20Repositories-Explore-1f6feb?style=for-the-badge&logo=github" alt="Repositories"/>
+  <img src="https://img.shields.io/badge/EXPLORE%20MY%20PROJECTS-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Projects"/>
 </a>
 
-</div>
+<br/><br/>
 
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-My GitHub contribution calendar is displayed directly on my GitHub profile.
-
-<a href="https://github.com/cloz0">
-  <img src="https://img.shields.io/badge/View%20Contribution%20Calendar-58A6FF?style=for-the-badge&logo=github&logoColor=white" alt="Contribution Calendar"/>
-</a>
+**Building projects, learning new technologies, and sharing my work.**
 
 </div>
 
