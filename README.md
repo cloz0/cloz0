@@ -22,17 +22,18 @@ I enjoy building practical projects, experimenting with hardware, and exploring 
 
 **Programming & Development**
 
-<p>
+<p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="38" alt="C"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="38" alt="C++"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="38" alt="C#"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="38" alt="Python"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" width="38" alt="Dart"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" width="38" alt="Flutter"/>
 </p>
 
 **Hardware & Environment**
 
-<p>
+<p align="left">
   <img src="https://cdn.simpleicons.org/espressif/E7352C" width="38" alt="ESP32"/>
   <img src="https://cdn.simpleicons.org/platformio/F5822A" width="38" alt="PlatformIO"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="38" alt="Linux"/>
@@ -50,11 +51,23 @@ I enjoy building practical projects, experimenting with hardware, and exploring 
 | [Ground Control Station](https://github.com/cloz0/gcs_yer_istasyonu) | Ground station project for flight controller development | Python |
 | [2D Character Control](https://github.com/cloz0/2d_character_control) | 2D character controller for Unity | C# |
 
+---
+
 ### GitHub Overview
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=cloz0&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cloz0&layout=compact&theme=github_dark&hide_border=true" />
+  <a href="https://github.com/cloz0">
+    <img src="https://img.shields.io/github/followers/cloz0?style=for-the-badge&logo=github&label=FOLLOWERS&color=181717" alt="GitHub Followers"/>
+  </a>
+  <a href="https://github.com/cloz0?tab=repositories">
+    <img src="https://img.shields.io/github/stars/cloz0?style=for-the-badge&logo=github&label=TOTAL%20STARS&color=181717" alt="GitHub Stars"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/cloz0?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore-My%20Repositories-2F81F7?style=flat-square&logo=github&logoColor=white" alt="Explore repositories"/>
+  </a>
 </p>
 
 ---
@@ -63,19 +76,16 @@ I enjoy building practical projects, experimenting with hardware, and exploring 
 
 <p align="center">
   <a href="https://github.com/cloz0">
-    <img src="https://cdn.simpleicons.org/github/FFFFFF" width="30" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-  &nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/berkan-baran-788500301/">
-    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="30" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  &nbsp;&nbsp;&nbsp;
   <a href="https://www.instagram.com/berkanbrn0/">
-    <img src="https://cdn.simpleicons.org/instagram/E4405F" width="30" alt="Instagram"/>
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
-  &nbsp;&nbsp;&nbsp;
   <a href="mailto:berkanbaran0742@outlook.com">
-    <img src="https://cdn.simpleicons.org/microsoftoutlook/0078D4" width="30" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email"/>
   </a>
 </p>
 
