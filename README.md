@@ -7,8 +7,12 @@
 
 **Software Developer · Embedded Systems · Aviation**
 
-[![GitHub](https://img.shields.io/badge/GitHub-cloz0-181717?style=flat-square&logo=github)](https://github.com/cloz0)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/berkan-baran-788500301/)
+<a href="https://github.com/cloz0">
+  <img src="https://img.shields.io/badge/GitHub-cloz0-181717?style=flat-square&logo=github" />
+</a>
+<a href="https://www.linkedin.com/in/berkan-baran-788500301/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" />
+</a>
 
 </div>
 
@@ -24,7 +28,7 @@ I enjoy combining software and hardware to build practical projects and explore 
 - ⚡ Working with ESP32 and embedded systems.
 - ✈️ Developing model aircraft and flight control projects.
 - 📡 Exploring telemetry and wireless communication systems.
-- 🐧 Linux user and open-source enthusiast.
+- 🐧 Using Linux as my primary development environment.
 
 ---
 
@@ -32,13 +36,13 @@ I enjoy combining software and hardware to build practical projects and explore 
 
 <div align="center">
 
-**Languages**
+**Programming Languages**
 
-<img src="https://skillicons.dev/icons?i=c,cpp,cs,python,dart" />
+<img src="https://skillicons.dev/icons?i=c,cpp,cs,python,dart" alt="Programming Languages"/>
 
-**Frameworks & Development**
+**Frameworks & Tools**
 
-<img src="https://skillicons.dev/icons?i=flutter,arduino,git,github,linux" />
+<img src="https://skillicons.dev/icons?i=flutter,arduino,git,github,linux" alt="Frameworks and Tools"/>
 
 </div>
 
@@ -86,16 +90,17 @@ I enjoy combining software and hardware to build practical projects and explore 
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=cloz0&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub Stats" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cloz0&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
-
-<br/><br/>
-
-<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=cloz0&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+<a href="https://github.com/cloz0">
+  <img src="https://img.shields.io/github/followers/cloz0?style=for-the-badge&logo=github&label=FOLLOWERS&color=238636" />
+</a>
+<a href="https://github.com/cloz0?tab=repositories">
+  <img src="https://img.shields.io/github/stars/cloz0?style=for-the-badge&logo=github&label=STARS&color=8957e5" />
+</a>
+<a href="https://github.com/cloz0?tab=repositories">
+  <img src="https://img.shields.io/badge/Public%20Repositories-Explore-1f6feb?style=for-the-badge&logo=github" />
+</a>
 
 </div>
-
 
 ---
 
@@ -103,9 +108,11 @@ I enjoy combining software and hardware to build practical projects and explore 
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/58A6FF/cloz0" alt="Berkan's GitHub Contribution Graph" width="95%"/>
+My GitHub contribution calendar is displayed directly on my GitHub profile.
 
-</div>
+<a href="https://github.com/cloz0">
+  <img src="https://img.shields.io/badge/View%20GitHub%20Contribution%20Calendar-58A6FF?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 </div>
 
@@ -116,25 +123,24 @@ I enjoy combining software and hardware to build practical projects and explore 
 <div align="center">
 
 <a href="https://github.com/cloz0">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 <a href="https://www.linkedin.com/in/berkan-baran-788500301/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 <a href="https://www.instagram.com/berkanbrn0/">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
 </a>
 <a href="mailto:berkanbaran0742@outlook.com">
-<img src="https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" />
+  <img src="https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=cloz0&style=flat-square&color=58A6FF&label=PROFILE+VIEWS" />
+<img src="https://komarev.com/ghpvc/?username=cloz0&style=flat-square&color=58A6FF&label=PROFILE+VIEWS" alt="Profile Views"/>
 
 <br/><br/>
 
 <sub>Building · Learning · Exploring</sub>
 
 </div>
-
